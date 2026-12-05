@@ -41,17 +41,17 @@
     },
     {
         "title": "API Models",
-        "description": "The structured formats used across all HouseLearning API endpoints. These models define how data is stored, returned, and validated.",
+            "description": "Request and response schemas for the Firebase HTTPS functions currently documented. HouseLearning does not expose public REST endpoints for profiles, lessons, or analytics.",
         "link": "/docs/api/models.html"
     },
     {
         "title": "API Reference",
-        "description": "Everything you need to integrate with HouseLearning’s ecosystem — fully documented, typed, and ready to use.",
+            "description": "Current Firebase HTTPS function contracts and an OpenAPI 3.1 specification. Function URLs are available only after deployment.",
         "link": "/docs/api/reference.html"
     },
     {
         "title": "API Status",
-        "description": "HouseLearning's API Status.",
+            "description": "Browser-side website reachability check; cross-origin restrictions prevent a definitive HTTP status check without a server-side proxy.",
         "link": "/docs/api/status.html"
     },
     {
@@ -86,7 +86,7 @@
     },
     {
         "title": "HouseLearning Feedback Window",
-        "description": "The **Feedback Window** is the little pop-up you see at the bottom-right of HouseLearning pages.",
+        "description": "How the optional feedback survey stores ratings, comments, optional screenshots, and browser/page context through Firebase.",
         "link": "/docs/intro/feedback.html"
     },
     {
@@ -105,8 +105,8 @@
         "link": "https://bit.ly/hslrn-yt"
     },
     {
-        "title": "HouseLearning Chrome Extension",
-        "description": "HouseLearning Chrome Extension — What & Why",
+        "title": "Planned HouseLearning Browser Extension",
+        "description": "Roadmap status only: no public extension release or installation package is currently available.",
         "link": "https://houselearning.org/docs/intro/extension.html"
     },
         {

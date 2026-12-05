@@ -72,17 +72,16 @@
                         <h4 class="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-2">Core Features</h4>
                         <ul class="space-y-1 text-sm">
                             <li><a href="#" class="block p-2 rounded-lg text-primary-accent bg-blue-50 font-semibold">Feedback Window</a></li>
-                            <li><a href="/docs/interface/notifications.html" class="block p-2 rounded-lg text-gray-700 hover:bg-gray-100">Notifications</a></li>
-                            <li><a href="/docs/interface/account.html" class="block p-2 rounded-lg text-gray-700 hover:bg-gray-100">Account Settings</a></li>
+                            <li><a href="/docs/api/reference.html#notifications" class="block p-2 rounded-lg text-gray-700 hover:bg-gray-100">Notification API</a></li>
+                            <li><a href="/docs/api/reference.html#transport" class="block p-2 rounded-lg text-gray-700 hover:bg-gray-100">Firebase Authentication</a></li>
                         </ul>
                     </div>
 
                     <div class="pt-4">
                         <h4 class="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-2">Help & Support</h4>
                         <ul class="space-y-1 text-sm">
-                            <li><a href="/docs/support/troubleshooting.html" class="block p-2 rounded-lg text-gray-700 hover:bg-gray-100">Troubleshooting</a></li>
-                            <li><a href="/docs/support/faq.html" class="block p-2 rounded-lg text-gray-700 hover:bg-gray-100">FAQ</a></li>
-                            <li><a href="/docs/support/contact.html" class="block p-2 rounded-lg text-gray-700 hover:bg-gray-100">Contact Support</a></li>
+                            <li><a href="/docs/helpcenter/troubleshoot.html" class="block p-2 rounded-lg text-gray-700 hover:bg-gray-100">Troubleshooting</a></li>
+                            <li><a href="/docs/helpcenter/index.html" class="block p-2 rounded-lg text-gray-700 hover:bg-gray-100">Help Center</a></li>
                         </ul>
                     </div>
                 </nav>
@@ -103,19 +102,19 @@
                         <!-- Text Content -->
                         <div>
                             <p class="text-lg text-gray-700 leading-relaxed mb-6">
-                                The **Feedback Window** is the little pop-up you see at the bottom-right of HouseLearning pages. It's our lightweight, zero-cost way to gather suggestions, bug reports, and user ratings — all without needing a backend.
+                                The Feedback Window is an optional survey shown on some HouseLearning pages. The shared widget uses Firebase services to store submissions; it is not a backend-free or guaranteed zero-cost service.
                             </p>
 
                             <h2 class="text-2xl font-bold text-gray-800 mb-3">Why It Exists</h2>
                             <p class="text-gray-700 leading-relaxed mb-4">
                                 HouseLearning uses things like Google Analytics and Firebase to run. We want to know how we are doing as a site & as a team.
-                                That means we needed a feedback system that:
+                                The widget can:
                             </p>
 
                             <ul class="list-disc list-inside text-gray-700 space-y-2 ml-1">
                                 <li>loads instantly on every page</li>
-                                <li>stores responses locally until submitted</li>
-                                <li>runs on pure JavaScript without a backend</li>
+                                <li>collect ratings and an optional written comment</li>
+                                <li>include page and interaction context to help diagnose reported issues</li>
                                 <li>feels familiar — like Google's “Send Feedback” popout</li>
                             </ul>
 
@@ -132,8 +131,7 @@
 
                             <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-3">Where Your Feedback Goes</h2>
                             <p class="text-gray-700 leading-relaxed mb-4">
-                                Feedback is sent to a GitHub endpoint used by HouseLearning maintainers.  
-                                No personal data. No tracking. Just your message — that’s it.
+                                Submissions are stored in Firebase Firestore. A submission can include rating answers, a written comment, an optional screenshot, the browser user-agent string, and page/activity context such as the current path, page views, clicks, scroll depth, time on page, and named features used. The widget associates a signed-in Firebase user ID or an anonymous survey identifier with its rate-limit record. Do not include passwords, payment details, or other sensitive information in feedback. See the <a href="https://www.houselearning.org/privacy.html" class="text-primary-accent underline">HouseLearning privacy statement</a> for broader site disclosures.
                             </p>
                         </div>
 

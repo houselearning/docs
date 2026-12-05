@@ -1,7 +1,6 @@
 # HouseLearning Docs
-> NOTE: HOUSELEARNING API COMING SOON!
 
-Welcome to the official documentation for **HouseLearning** — the platform packed with tools, guides, APIs, and developer resources that help you build, ship, and level up faster.
+Welcome to the documentation site for **HouseLearning**. It contains installation guidance, help articles, developer guides, and a reference for the Firebase HTTPS functions currently documented by the project. HouseLearning does not currently expose a general public REST API.
 
 This repo gives you:
 
@@ -9,45 +8,45 @@ This repo gives you:
 - 📘 Developer guides that actually make sense  
 - ⚙️ Config pages so you don’t get lost  
 - 💾 API references & data models  
+- 💾 Firebase function reference, data models, and an OpenAPI 3.1 specification  
 - 🛠 Troubleshooting that slaps  
 - 📡 Built-in feedback + cookie banners  
 - 📚 A simple, extensible file structure  
 
-## 🚀 Quick Start
-
-Clone the repo and launch the docs locally:
-```
+Clone the repository and preview the docs locally:
+```sh
 git clone https://github.com/houselearning/docs.git
 cd docs
 ```
-Preview the docs:
+
+Then run:
 ```
 npx serve .
 ```
-# or use VS Code Live Server
+Alternatively, open the folder with VS Code Live Server.
 
-## 📁 Project Structure (soon to update)
+## 📁 Project Structure
 ```
 /docs
-  /getting-started
-    install.html
-    configuration.html
   /api
-    reference.html
-    data-models.html
     dev-guides.html
-  /troubleshooting
-    index.html
-  /assets
-    styles.css
-    script.js
-  /components
-    header.html
-    footer.html
-docs.json
-index.html
-404.html
-README.md
+    models.html
+    openapi.json
+    reference.html
+    status.html
+  /helpcenter
+  /installation
+  /intro
+  /markdown
+  /readthedocs
+  /roadmap
+  /web-img-assets
+  forum.html
+  forum-moderation.mjs
+  search.js
+  docs.json
+  index.html
+  404.html
 ```
 
 ## 📦 Features
@@ -64,30 +63,22 @@ Powered by a docs.json index:
 - Clean dropdown UI  
 
 ### 🧩 Developer-Focused Content  
-- API endpoints  
-- Data models  
-- Full dev guides  
+- Current Firebase HTTPS function contracts and data models  
+- An OpenAPI 3.1 specification for those documented functions  
+- Developer guides  
 - Patterns + best practices  
 
 ### 🛠 Troubleshooting  
 Quick fixes, error explanations, and “Still Stuck?” links baked into the flow.
 
-## 📡 Built-In Enhancements
-```
-<script src="/cookiebanner.js"></script>
-<script src="https://houselearning.github.io/feedback.js"></script>
-```
+## 📡 Shared Runtime
+
+Pages may load shared search, cookie-consent, and feedback assets from the configured HouseLearning deployment paths. When previewing locally, use a server and account for those deployment-root URLs.
 ## 🤝 Contributing
 
 Pull requests? Yes.  
-New docs pages? Absolutely.  
-Random typo fixes? Please.  
-
 Just fork → edit → PR.
 
-## 🐛 Found a bug?
-
-Open an issue or hit the feedback popup in the docs.
 
 ## 📜 License
 
@@ -95,6 +86,4 @@ Apache Licence 2.0.
 
 ## 💬 Final Note
 
-If you're building with HouseLearning, you’re already ahead of the curve.  
-These docs are crafted to stay clean, future-proof, and zero-BS.
-> Note: HouseLearning Docs is still a work in progress, so try not to report any issues if a link is broken or such - we know.
+The documentation changes alongside the project. Please report broken links, outdated behavior, or missing endpoint details through the repository issue tracker.
